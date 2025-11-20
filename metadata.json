@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Nebula Flow GLSL",
+  "description": "A high-performance, 60fps interactive WebGL shader experiment using Three.js and React Three Fiber. It features a custom GLSL fragment shader simulating fluid dynamics and domain warping.",
+  "requestFramePermissions": []
+}
